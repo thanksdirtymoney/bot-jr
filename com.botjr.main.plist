@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 
+  TEMPLATE FILE - Do not edit manually!
+  Run install-autostart.sh to install with your settings.
+  __INSTALL_PATH__ and __API_KEY__ are replaced automatically.
+-->
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.botjr.main</string>
+    
+    <key>ProgramArguments</key>
+    <array>
+        <string>/usr/bin/python3</string>
+        <string>main.py</string>
+    </array>
+    
+    <key>WorkingDirectory</key>
+    <string>__INSTALL_PATH__</string>
+    
+    <key>RunAtLoad</key>
+    <true/>
+    
+    <key>KeepAlive</key>
+    <false/>
+    
+    <key>StandardOutPath</key>
+    <string>__INSTALL_PATH__/botjr.log</string>
+    
+    <key>StandardErrorPath</key>
+    <string>__INSTALL_PATH__/botjr_error.log</string>
+    
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>ANTHROPIC_API_KEY</key>
+        <string>__API_KEY__</string>
+    </dict>
+</dict>
+</plist>

@@ -1,0 +1,13 @@
+# AI Assistant for Mac - Dependencies
+# Install with: pip3 install -r requirements.txt
+
+# For Claude (Anthropic)
+anthropic>=0.40.0
+
+# For Gemini (Google) - Free tier available!
+google-generativeai>=0.3.0
+
+# Note: Other dependencies are part of Python standard library:
+# - sqlite3 (for iMessage database)
+# - imaplib, smtplib (for email)
+# - json, os, time, etc.

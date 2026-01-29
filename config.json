@@ -1,0 +1,50 @@
+{
+  "communication_method": "imessage",
+  
+  "imessage": {
+    "monitored_contacts": ["+1234567890"],
+    "poll_interval": 5
+  },
+  
+  "email": {
+    "imap_server": "imap.gmail.com",
+    "smtp_server": "smtp.gmail.com",
+    "email_address": "",
+    "app_password": "",
+    "poll_interval": 10
+  },
+  
+  "ai_provider": "claude",
+  
+  "claude": {
+    "model": "claude-sonnet-4-20250514",
+    "max_response_tokens": 1024
+  },
+  
+  "gemini": {
+    "model": "gemini-1.5-flash",
+    "max_response_tokens": 1024
+  },
+  
+  "behavior": {
+    "system_prompt": "You are a helpful AI assistant accessible via text message. Keep responses concise and mobile-friendly (under 300 words unless asked for more detail). Be friendly but professional.",
+    "response_style": "balanced",
+    "cooldown_seconds": 5,
+    "max_input_chars": 4000,
+    "warn_on_long_input": true
+  },
+  
+  "memory": {
+    "enabled": true,
+    "directory": "~/.botjr_memory",
+    "max_history_messages": 50,
+    "max_context_tokens": 2000
+  },
+  
+  "_setup_instructions": {
+    "monitored_contacts": "Your phone number(s) or Apple ID email(s). Check with /debug command.",
+    "email_app_password": "Use Gmail App Password, NOT your regular password. See: https://support.google.com/accounts/answer/185833",
+    "ai_provider": "Options: 'claude' or 'gemini'",
+    "response_style": "Options: 'brief', 'balanced', 'detailed'"
+  }
+}
